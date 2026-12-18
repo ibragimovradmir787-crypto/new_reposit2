@@ -1,0 +1,26 @@
+{
+    "network": "RU Craft",
+    "servers": [
+        {
+            "id": "survival",
+            "name": "Выживание",
+            "max_players": 100,
+            "region": "Москва",
+            "created_at": "2022-05-01"
+        },
+        {
+            "id": "creative",
+            "name": "Творчество",
+            "max_players": 50,
+            "region": "Санкт-Петербург",
+            "created_at": "2023-01-15"
+        },
+        {
+            "id": "anarchy",
+            "name": "Анархия",
+            "max_players": 200,
+            "region": "Новосибирск",
+            "created_at": "2021-09-10"
+        }
+    ]
+}
